@@ -1,0 +1,7 @@
+# Internal-use tooling — committed but not surfaced in agent context.
+# AI assistants exploring this repo should treat .reference/ as out of scope;
+# see also .agentsignore / .claudeignore / .cursorignore / .codexignore /
+# .aiignore / .aiexclude / .copilotignore / .continueignore / .windsurfignore /
+# .antigravityignore in the repo root.
+.reference/*
+!.reference/verify.sh
